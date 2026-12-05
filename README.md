@@ -7,8 +7,8 @@ A lightweight, responsive voting page for the rs2b2t community.
 ## Voting links
 
 - [RSPS List — direct vote](https://www.rsps-list.com/index.php?a=in&u=Essence)
-- [RSPS.org — rs2b2t listing](https://rsps.org/server/rs2b2t)
-- [RSPSList — rs2b2t listing](https://rspslist.com/server/rs2b2t)
+- [RSPS.org — direct vote](https://rsps.org/server/rs2b2t/vote)
+- [RSPSList — direct vote](https://rspslist.com/server/rs2b2t/vote)
 
 ## Banner image
 
