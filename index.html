@@ -24,11 +24,11 @@
     h1 span{color:var(--gold)}
     .subtitle{color:var(--muted);max-width:570px;margin:0 auto 24px;font-size:17px}
     .banner{position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid #526148;border-radius:16px;min-height:180px;max-height:320px;background:linear-gradient(135deg,#273628,#101510 60%,#29341f)}
-    .banner img{display:block;width:100%;height:auto;max-height:320px;object-fit:cover}
+    .banner img{display:block;width:100%;height:auto;max-height:320px;object-fit:contain}
     .banner-placeholder{padding:40px 16px;text-align:center}
     .banner-placeholder strong{display:block;color:var(--gold);font:700 clamp(28px,6vw,52px) Georgia,serif}
     .banner-placeholder small{color:var(--muted)}
-    .banner:has(img:not([hidden])) .banner-placeholder{display:none}
+    .banner:has(img) .banner-placeholder{display:none}
     .section-head{display:flex;justify-content:space-between;gap:15px;align-items:end;margin:32px 0 16px}
     h2{font-size:24px;margin:0;letter-spacing:-.025em}
     .counter{font-size:13px;color:var(--muted)}
@@ -57,8 +57,7 @@
       <h1 id="main-title">Every vote <span>counts.</span></h1>
       <p class="subtitle">Show your support for rs2b2t. Pick a voting site below and help more players discover the server.</p>
       <div class="banner" aria-label="rs2b2t banner">
-        <!-- Replace the src below with the direct .gif URL from https://ibb.co/tTg7Cgfp once available. -->
-        <img id="hero-gif" src="https://ibb.co/tTg7Cgfp" alt="rs2b2t animated banner" hidden>
+        <img id="hero-gif" src="./rs2b2t%20header.gif" alt="rs2b2t animated server banner">
         <div class="banner-placeholder"><strong>rs2b2t</strong><small>Old-school adventure. Community-powered.</small></div>
       </div>
     </section>
@@ -71,15 +70,5 @@
     <p class="note">Each voting site has its own requirements and voting cooldown. Links open in a new tab.</p>
   </main>
   <footer class="wrap">Made for the rs2b2t community · <a href="https://github.com/36y/rs2b2t-vote">Source on GitHub</a></footer>
-  <script>
-    // ibb.co share URLs return HTML, not a GIF. Keep the fallback visible until a direct image is provided.
-    const image = document.getElementById('hero-gif');
-    const directGifUrl = '';
-    if (directGifUrl) {
-      image.src = directGifUrl;
-      image.onload = () => { image.hidden = false; };
-      image.onerror = () => { image.hidden = true; };
-    }
-  </script>
 </body>
 </html>
