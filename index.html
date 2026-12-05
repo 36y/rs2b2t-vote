@@ -1,74 +1,39 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#101410">
-  <meta name="description" content="All rs2b2t voting links in one place. Support the server on RSPS toplists.">
-  <meta property="og:title" content="rs2b2t | Vote for the server">
-  <meta property="og:description" content="Support rs2b2t. All three voting sites in one place.">
-  <title>rs2b2t — Vote for the Server</title>
-  <style>
-    :root{color-scheme:dark;--bg:#0b0e0d;--surface:#151a17;--stroke:#303b33;--text:#f3f4ed;--muted:#abb6ad;--gold:#d8b776;--green:#a3dfab}*{box-sizing:border-box}
-    body{margin:0;min-height:100vh;background:radial-gradient(ellipse 90% 55% at 50% -10%,#304031 0%,transparent 75%),var(--bg);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text)}
-    .wrap{width:min(960px,calc(100% - 36px));margin:auto}
-    header{padding:22px 0;border-bottom:1px solid #ffffff12}
-    .top{display:flex;align-items:center;justify-content:space-between;gap:15px}
-    .brand{font-weight:900;font-size:22px;letter-spacing:.06em;color:var(--gold);text-decoration:none}
-    .nav{font-size:13px;color:var(--muted);text-decoration:none}
-    .nav:hover{color:#fff}
-    main{padding:38px 0 70px}
-    .hero{text-align:center;padding:25px 0 30px}
-    .eyebrow{font-size:12px;letter-spacing:.25em;font-weight:800;text-transform:uppercase;color:var(--green)}
-    h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.04em;font-size:clamp(40px,7vw,72px);line-height:1.05;margin:12px 0}
-    h1 span{color:var(--gold)}
-    .subtitle{color:var(--muted);max-width:570px;margin:0 auto 24px;font-size:17px}
-    .banner{position:relative;display:grid;place-items:center;overflow:hidden;border:1px solid #526148;border-radius:16px;min-height:180px;max-height:320px;background:linear-gradient(135deg,#273628,#101510 60%,#29341f)}
-    .banner img{display:block;width:100%;height:auto;max-height:320px;object-fit:contain}
-    .banner-placeholder{padding:40px 16px;text-align:center}
-    .banner-placeholder strong{display:block;color:var(--gold);font:700 clamp(28px,6vw,52px) Georgia,serif}
-    .banner-placeholder small{color:var(--muted)}
-    .banner:has(img) .banner-placeholder{display:none}
-    .section-head{display:flex;justify-content:space-between;gap:15px;align-items:end;margin:32px 0 16px}
-    h2{font-size:24px;margin:0;letter-spacing:-.025em}
-    .counter{font-size:13px;color:var(--muted)}
-    .cards{display:grid;gap:13px}
-    .card{background:linear-gradient(115deg,#1c241e,#131915);border:1px solid var(--stroke);border-radius:16px;padding:22px;display:flex;align-items:center;gap:18px;justify-content:space-between;transition:border-color .2s,transform .2s}
-    .card:hover{border-color:#b8a777;transform:translateY(-2px)}
-    .site{display:flex;align-items:center;gap:16px;min-width:0}
-    .number{height:45px;width:45px;flex:none;border:1px solid #6a6040;color:var(--gold);border-radius:13px;display:grid;place-items:center;font-weight:800}
-    h3{margin:0;font-size:19px}
-    .desc{color:var(--muted);font-size:13px;margin:4px 0 0}
-    .button{background:linear-gradient(180deg,#e5c98d,#c7a15f);border:1px solid #edcf97;color:#201a10;font-size:14px;font-weight:850;white-space:nowrap;padding:12px 21px;border-radius:10px;text-decoration:none;transition:filter .2s}
-    .button:hover,.button:focus-visible{filter:brightness(1.1)}
-    a:focus-visible{outline:3px solid var(--green);outline-offset:4px}
-    .note{text-align:center;color:var(--muted);font-size:13px;margin:26px 0}
-    footer{border-top:1px solid #ffffff12;padding:24px 0 34px;text-align:center;color:var(--muted);font-size:13px}
-    footer a{color:var(--gold)}
-    @media(max-width:550px){main{padding-top:19px}.card{flex-wrap:wrap;padding:16px}.site{width:100%}.button{width:100%;text-align:center}.section-head{align-items:center}h3{font-size:17px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c0d10">
+<meta name="description" content="Vote for rs2b2t on all three RSPS toplists.">
+<title>rs2b2t | Voting Hub</title>
+<style>
+:root{color-scheme:dark;--bg:#0c0d10;--panel:#14161b;--line:#282b32;--gold:#e5bd75;--muted:#a0a4af;--white:#f5f4f0}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse 650px 380px at 50% 0,#33271980,transparent 100%),var(--bg);color:var(--white);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.wrap{width:min(680px,calc(100% - 36px));margin:auto}
+header{border-bottom:1px solid #ffffff0c;padding:19px 0}.top{display:flex;align-items:center;justify-content:space-between}.brand{font-size:20px;font-weight:850;letter-spacing:-.04em;color:var(--white);text-decoration:none}.brand span{color:var(--gold)}.tag{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+main{padding:48px 0 36px}.hero{text-align:center}.eyebrow{color:var(--gold);font-size:12px;font-weight:750;letter-spacing:.24em;text-transform:uppercase;margin:0 0 18px}.banner{display:flex;justify-content:center;align-items:center;margin:0 auto 24px;max-width:468px;max-height:60px}.banner img{display:block;width:auto;height:auto;max-width:min(100%,468px);max-height:60px;object-fit:contain}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.08;letter-spacing:-.055em;margin:0 0 12px;font-weight:800}.subtitle{color:var(--muted);max-width:440px;margin:0 auto;font-size:15px}.section-head{display:flex;justify-content:space-between;align-items:center;margin:40px 0 13px}h2{font-size:12px;letter-spacing:.15em;text-transform:uppercase;margin:0;color:var(--muted)}.count{font-size:12px;color:var(--muted)}
+.cards{display:grid;gap:10px}.card{display:flex;align-items:center;gap:15px;padding:19px;background:linear-gradient(120deg,#1b1c21,var(--panel));border:1px solid var(--line);border-radius:13px;transition:border-color .18s,background .18s}.card:hover{border-color:#8c7046;background:#1e1e22}.number{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:10px;background:#e5bd7510;border:1px solid #e5bd752b;color:var(--gold);font-size:13px;font-weight:750;font-variant-numeric:tabular-nums}.site{flex:1;min-width:0}h3{font-size:17px;letter-spacing:-.02em;margin:0}.desc{font-size:12px;color:var(--muted);margin:4px 0 0}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:11px 16px;border-radius:8px;background:var(--gold);color:#21190e;text-decoration:none;font-weight:800;font-size:13px;white-space:nowrap;transition:background .18s}.button:hover{background:#ffda98}.button svg{width:14px;height:14px}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}.note{text-align:center;color:var(--muted);font-size:12px;margin:22px 0 0}footer{border-top:1px solid var(--line);padding:22px 0 30px;text-align:center;font-size:12px;color:var(--muted)}footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--gold)}
+@media(max-width:440px){main{padding-top:32px}.card{padding:13px;gap:10px}.number{width:32px;height:36px}.button{padding:10px;gap:6px}h3{font-size:15px}.desc{font-size:11px}.section-head{margin-top:30px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
 <body>
-  <header><div class="wrap top"><a class="brand" href="./">rs2b2t</a><a class="nav" href="https://github.com/36y/rs2b2t-vote" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></header>
-  <main class="wrap">
-    <section class="hero" aria-labelledby="main-title">
-      <div class="eyebrow">Support the server</div>
-      <h1 id="main-title">Every vote <span>counts.</span></h1>
-      <p class="subtitle">Show your support for rs2b2t. Pick a voting site below and help more players discover the server.</p>
-      <div class="banner" aria-label="rs2b2t banner">
-        <img id="hero-gif" src="./rs2b2t%20header.gif" alt="rs2b2t animated server banner">
-        <div class="banner-placeholder"><strong>rs2b2t</strong><small>Old-school adventure. Community-powered.</small></div>
-      </div>
-    </section>
-    <div class="section-head"><h2>Voting sites</h2><div class="counter">3 places to vote</div></div>
-    <section class="cards" aria-label="Voting links">
-      <article class="card"><div class="site"><div class="number">01</div><div><h3>RSPS List</h3><p class="desc">Vote for Essence / rs2b2t</p></div></div><a class="button" href="https://www.rsps-list.com/index.php?a=in&amp;u=Essence" target="_blank" rel="noopener noreferrer">Vote now ↗</a></article>
-      <article class="card"><div class="site"><div class="number">02</div><div><h3>RSPS.org</h3><p class="desc">Direct rs2b2t vote page</p></div></div><a class="button" href="https://rsps.org/server/rs2b2t/vote" target="_blank" rel="noopener noreferrer">Vote now ↗</a></article>
-      <article class="card"><div class="site"><div class="number">03</div><div><h3>RSPSList.com</h3><p class="desc">Direct rs2b2t vote page</p></div></div><a class="button" href="https://rspslist.com/server/rs2b2t/vote" target="_blank" rel="noopener noreferrer">Vote now ↗</a></article>
-    </section>
-    <p class="note">Each voting site has its own requirements and voting cooldown. Links open in a new tab.</p>
-  </main>
-  <footer class="wrap">Made for the rs2b2t community · <a href="https://github.com/36y/rs2b2t-vote">Source on GitHub</a></footer>
+<header><div class="wrap top"><a class="brand" href="./">rs2<span>b2t</span></a><span class="tag">Voting hub</span></div></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="heading">
+<p class="eyebrow">Support the server</p>
+<div class="banner"><img src="./rs2b2t%20header.gif" alt="rs2b2t animated server banner"></div>
+<h1 id="heading">Every vote counts.</h1>
+<p class="subtitle">Help rs2b2t grow. Support the community by voting on the toplists below.</p>
+</section>
+<div class="section-head"><h2>Voting sites</h2><span class="count">03 available</span></div>
+<section class="cards" aria-label="Voting links">
+<article class="card"><span class="number" aria-hidden="true">01</span><div class="site"><h3>RSPS List</h3><p class="desc">Direct rs2b2t vote page</p></div><a class="button" href="https://www.rsps-list.com/index.php?a=in&amp;u=Essence" target="_blank" rel="noopener noreferrer" aria-label="Vote on RSPS List (opens in a new tab)">Vote now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></article>
+<article class="card"><span class="number" aria-hidden="true">02</span><div class="site"><h3>RSPS.org</h3><p class="desc">Direct rs2b2t vote page</p></div><a class="button" href="https://rsps.org/server/rs2b2t/vote" target="_blank" rel="noopener noreferrer" aria-label="Vote on RSPS.org (opens in a new tab)">Vote now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></article>
+<article class="card"><span class="number" aria-hidden="true">03</span><div class="site"><h3>RSPSList.com</h3><p class="desc">Direct rs2b2t vote page</p></div><a class="button" href="https://rspslist.com/server/rs2b2t/vote" target="_blank" rel="noopener noreferrer" aria-label="Vote on RSPSList.com (opens in a new tab)">Vote now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></article>
+</section>
+<p class="note">Voting links open in a new tab. Each site has its own voting cooldown.</p>
+</main>
+<footer class="wrap">Made for the rs2b2t community &nbsp;·&nbsp; <a href="https://github.com/36y/rs2b2t-vote">GitHub</a></footer>
 </body>
 </html>
