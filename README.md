@@ -12,9 +12,7 @@ A lightweight, responsive voting page for the rs2b2t community.
 
 ## Banner image
 
-The supplied image-share page is https://ibb.co/tTg7Cgfp. GitHub Pages needs a direct GIF image URL or an image file committed to this repository. The site currently displays a styled header placeholder instead of embedding the HTML sharing page.
-
-To add the banner, save the GIF as `assets/banner.gif` in this repository. Replace the `directGifUrl = ''` value at the bottom of `index.html` with `'./assets/banner.gif'`.
+The animated banner is hosted locally as `rs2b2t header.gif` and displayed directly below Support the server, at a maximum of 468 × 60 pixels, preserving its aspect ratio.
 
 ## Deployment
 
